@@ -1,0 +1,237 @@
+{
+  "_buttons.html5-BzoU7Ajo.js": {
+    "file": "assets/buttons.html5-BzoU7Ajo.js",
+    "name": "buttons.html5",
+    "imports": [
+      "_dataTables-D7QbPgik.js"
+    ]
+  },
+  "_dataTables-D7QbPgik.js": {
+    "file": "assets/dataTables-D7QbPgik.js",
+    "name": "dataTables"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-DCXlvgz1.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/images/dark-mode.png": {
+    "file": "assets/dark-mode-DZoSX3Se.png",
+    "src": "resources/images/dark-mode.png"
+  },
+  "resources/images/interfaz/Marcap.jpg": {
+    "file": "assets/Marcap-B6P74K0v.jpg",
+    "src": "resources/images/interfaz/Marcap.jpg"
+  },
+  "resources/images/interfaz/add.png": {
+    "file": "assets/add-Cyt08MEU.png",
+    "src": "resources/images/interfaz/add.png"
+  },
+  "resources/images/interfaz/busqueda.png": {
+    "file": "assets/busqueda-vsRWl8MD.png",
+    "src": "resources/images/interfaz/busqueda.png"
+  },
+  "resources/images/interfaz/fondocope.jpg": {
+    "file": "assets/fondocope-CP6eyDeC.jpg",
+    "src": "resources/images/interfaz/fondocope.jpg"
+  },
+  "resources/images/interfaz/fondoobscuro.jpg": {
+    "file": "assets/fondoobscuro-e-ftGKrz.jpg",
+    "src": "resources/images/interfaz/fondoobscuro.jpg"
+  },
+  "resources/images/interfaz/fundadores.webp": {
+    "file": "assets/fundadores-yX7aklZf.webp",
+    "src": "resources/images/interfaz/fundadores.webp"
+  },
+  "resources/images/interfaz/report.svg": {
+    "file": "assets/report-B0otqEHp.svg",
+    "src": "resources/images/interfaz/report.svg"
+  },
+  "resources/images/interfaz/userblock.png": {
+    "file": "assets/userblock-BL3c4JZA.png",
+    "src": "resources/images/interfaz/userblock.png"
+  },
+  "resources/images/login/cat2.png": {
+    "file": "assets/cat2---gZr7EA.png",
+    "src": "resources/images/login/cat2.png"
+  },
+  "resources/images/login/fondo.png": {
+    "file": "assets/fondo-aPq5ugtw.png",
+    "src": "resources/images/login/fondo.png"
+  },
+  "resources/images/login/icono.webp": {
+    "file": "assets/icono-CP5PenOV.webp",
+    "src": "resources/images/login/icono.webp"
+  },
+  "resources/images/login/logoyk.svg": {
+    "file": "assets/logoyk-fXhw26UX.svg",
+    "src": "resources/images/login/logoyk.svg"
+  },
+  "resources/images/login/yk.jpg": {
+    "file": "assets/yk-Cnxd6Son.jpg",
+    "src": "resources/images/login/yk.jpg"
+  },
+  "resources/images/logo/lg.png": {
+    "file": "assets/lg-BMdjamu2.png",
+    "src": "resources/images/logo/lg.png"
+  },
+  "resources/images/logo/logo1.png": {
+    "file": "assets/logo1-C5nDpv9k.png",
+    "src": "resources/images/logo/logo1.png"
+  },
+  "resources/images/servicios/adduser.webm": {
+    "file": "assets/adduser-DJzQAbtr.webm",
+    "src": "resources/images/servicios/adduser.webm"
+  },
+  "resources/images/servicios/ajustes.webm": {
+    "file": "assets/ajustes-BbhUXCSs.webm",
+    "src": "resources/images/servicios/ajustes.webm"
+  },
+  "resources/images/servicios/identidad.webm": {
+    "file": "assets/identidad-oaZCzfXS.webm",
+    "src": "resources/images/servicios/identidad.webm"
+  },
+  "resources/images/servicios/informe.webm": {
+    "file": "assets/informe-c3V_t9B4.webm",
+    "src": "resources/images/servicios/informe.webm"
+  },
+  "resources/images/servicios/nuevoms.webm": {
+    "file": "assets/nuevoms-Cyr0Gp7x.webm",
+    "src": "resources/images/servicios/nuevoms.webm"
+  },
+  "resources/images/servicios/rechazado.webm": {
+    "file": "assets/rechazado-DAEChv74.webm",
+    "src": "resources/images/servicios/rechazado.webm"
+  },
+  "resources/images/servicios/redaccion.webm": {
+    "file": "assets/redaccion-BlszicgF.webm",
+    "src": "resources/images/servicios/redaccion.webm"
+  },
+  "resources/images/servicios/reportecredito.webm": {
+    "file": "assets/reportecredito-DyU2T7iU.webm",
+    "src": "resources/images/servicios/reportecredito.webm"
+  },
+  "resources/images/servicios/reportes.webm": {
+    "file": "assets/reportes-WXEdF-ml.webm",
+    "src": "resources/images/servicios/reportes.webm"
+  },
+  "resources/images/servicios/serv1.png": {
+    "file": "assets/serv1-CUQrs-Qr.png",
+    "src": "resources/images/servicios/serv1.png"
+  },
+  "resources/images/servicios/serv2.png": {
+    "file": "assets/serv2-BkcH_lR1.png",
+    "src": "resources/images/servicios/serv2.png"
+  },
+  "resources/images/servicios/serv3.png": {
+    "file": "assets/serv3-VKLF39eb.png",
+    "src": "resources/images/servicios/serv3.png"
+  },
+  "resources/images/servicios/serv4.png": {
+    "file": "assets/serv4-B6nwOJsh.png",
+    "src": "resources/images/servicios/serv4.png"
+  },
+  "resources/images/servicios/serv5.png": {
+    "file": "assets/serv5-BKPqoJhH.png",
+    "src": "resources/images/servicios/serv5.png"
+  },
+  "resources/images/servicios/serv6.png": {
+    "file": "assets/serv6-BnInQ2nF.png",
+    "src": "resources/images/servicios/serv6.png"
+  },
+  "resources/images/servicios/usercredito.webm": {
+    "file": "assets/usercredito-BLvIzdjb.webm",
+    "src": "resources/images/servicios/usercredito.webm"
+  },
+  "resources/images/servicios/verificacion.webm": {
+    "file": "assets/verificacion-BiLqsPEB.webm",
+    "src": "resources/images/servicios/verificacion.webm"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-vpsm-87i.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/scripts-micope/lista-mp.js": {
+    "file": "assets/lista-mp-BMyW2YUu.js",
+    "name": "lista-mp",
+    "src": "resources/js/scripts-micope/lista-mp.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js"
+    ]
+  },
+  "resources/js/scripts-micope/mpcredito.js": {
+    "file": "assets/mpcredito-D36ZWcag.js",
+    "name": "mpcredito",
+    "src": "resources/js/scripts-micope/mpcredito.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js"
+    ]
+  },
+  "resources/js/scripts-micope/solicitudes-autorizadas.js": {
+    "file": "assets/solicitudes-autorizadas-CPRW-lVo.js",
+    "name": "solicitudes-autorizadas",
+    "src": "resources/js/scripts-micope/solicitudes-autorizadas.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js",
+      "_buttons.html5-BzoU7Ajo.js"
+    ]
+  },
+  "resources/js/scripts-micope/solicitudes-entrantes.js": {
+    "file": "assets/solicitudes-entrantes-BxJYFgnU.js",
+    "name": "solicitudes-entrantes",
+    "src": "resources/js/scripts-micope/solicitudes-entrantes.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js",
+      "_buttons.html5-BzoU7Ajo.js"
+    ]
+  },
+  "resources/js/scripts-micope/solicitudes-rechazadas.js": {
+    "file": "assets/solicitudes-rechazadas-GT__ino7.js",
+    "name": "solicitudes-rechazadas",
+    "src": "resources/js/scripts-micope/solicitudes-rechazadas.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js",
+      "_buttons.html5-BzoU7Ajo.js"
+    ]
+  },
+  "resources/js/scripts-micope/solicitudes-sin-procesar.js": {
+    "file": "assets/solicitudes-sin-procesar-C3qkUMc1.js",
+    "name": "solicitudes-sin-procesar",
+    "src": "resources/js/scripts-micope/solicitudes-sin-procesar.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js",
+      "_buttons.html5-BzoU7Ajo.js"
+    ]
+  },
+  "resources/js/scripts-micope/tabla-lista-credito.js": {
+    "file": "assets/tabla-lista-credito-DHpq0Syh.js",
+    "name": "tabla-lista-credito",
+    "src": "resources/js/scripts-micope/tabla-lista-credito.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js",
+      "_buttons.html5-BzoU7Ajo.js"
+    ]
+  },
+  "resources/js/scripts-micope/tabla-lista-mp.js": {
+    "file": "assets/tabla-lista-mp-BsOM0JaD.js",
+    "name": "tabla-lista-mp",
+    "src": "resources/js/scripts-micope/tabla-lista-mp.js",
+    "isEntry": true,
+    "imports": [
+      "_dataTables-D7QbPgik.js",
+      "_buttons.html5-BzoU7Ajo.js"
+    ]
+  }
+}

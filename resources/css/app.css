@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+@import 'datatables.net-dt';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+--color-azul-marino: #013d7b;
+  --color-verde-cope: #5aba03;
+
+}
+
+
+/* --- INICIO: ESTILOS PARA EL BUSCADOR NATIVO DE DATATABLES (Versión 2.x) --- */
+
+/* 1. Contenedor Principal */
+div.dt-container .dt-search {
+    display: flex;
+    justify-content: flex-end; /* buscador a la derecha */
+    align-items: center;
+    gap: 12px; /* espacio entre el logo y el buscador */
+    padding-top: 8px;
+    padding-bottom: 8px;
+    position: relative;
+}
+
+/* 🖼️ Imagen (avatar) al lado izquierdo */
+div.dt-container .dt-search::before {
+    content: "";
+    display: block;
+    width: 38px;
+    height: 38px;
+    background-image: url("../images/interfaz/busqueda.png");
+    background-size: contain; /* 👈 mantiene la proporción sin recortar */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent; /* 👈 asegura fondo transparente */
+    /* border-radius: 50%; 👈 hace la imagen redonda */
+    flex-shrink: 0;
+    /* box-shadow: 0 0 4px rgba(0,0,0,0.15); opcional: sombra suave */
+}
+
+/* 2. Ocultamos la etiqueta <label> predeterminada */
+div.dt-container .dt-search label {
+    display: none;
+}
+
+/* 3. Input personalizado */
+div.dt-container .dt-search input {
+    width: 384px; /* w-96 */
+    padding: 8px 16px 8px 40px; /* espacio para el ícono */
+    background-color: #f3f4f6;
+    color: #1f2937;
+    border: 1px solid #3b82f6;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    outline: none;
+    transition: all 0.15s ease-in-out;
+}
+
+div.dt-container .dt-search input::placeholder {
+    color: #6b7280;
+    opacity: 1;
+}
+
+/* 4. Dark mode */
+.dark div.dt-container .dt-search input {
+    background-color: #374151;
+    color: #ffffff;
+    border-color: #4b5563;
+}
+
+.dark div.dt-container .dt-search input::placeholder {
+    color: #9ca3af;
+}
+
+

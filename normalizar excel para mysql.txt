@@ -1,0 +1,58 @@
+
+
+Procedimiento para convertir excel a csv para una carga limpia
+
+EXCEL: Definimos las columnas que necesitemos
+para campos que se quiere insertar como null, el excel no puede ir vacio por lo que insertamos
+en las celdas \N lo que en mysql reconocera autoamticamente en null
+
+CAMPOS DELICADOS
+*******FECHAS*******
+--- Fechas con formato  Dia mes año 1/2/2025 
+--- Convertir fechas a formato año mes dia 2025/2/29
+--- Mysql acepta el formato con guiones 2025-2-29 por lo que hay que converitr
+
+**Convertir fechas de 1/2/2025, 2025/2/29 --> 2025-2-29******
+
+En excel PREPARAR FECHAS	
+Eliminamos la fila delos titulos de la tabla no lo vamos a usar en la importacion
+		1. Seleccionar la columna o celdas con fechas a modificar
+		1.1 Inicio->Numero->MAS FORMATOS DE NUMERO
+		1.2 Numero->Categoria-FECHA
+		1.3 Tipo->Formato año-mes-dia (2025-12-22)
+		1.4 Configuracion Regional (ubicacion)-> Español Guatemala o Español USA si no aaprece el formato de 1.3
+		
+		2. al hacer esto va a parecer que no se ocurrio anda pero hay que hacer otro paso mas
+		2.1  Seleccionar la columna o celdas de fecha a modificar
+		2.2	Datos->Herramientas de Datos-> Texto en columnas
+		2.3 Asistente para convertir...**Delimitados->separadores**Tabulacion->Formato de los datos..**Fecha**->**AMD(año mes dia)
+		
+		3 Rellenar espacios Vacios de la data para insertar en null en la BD
+		3.1 Seleccionmos toda la tabla(Hasta donde abarca nuestra data)
+		3.2 F5 para mostrar la ventana de **IR A** o Inicio->Edicion->Buscar y seleccionar-> IR A
+		3.3 Clicl boton *Especial*->Seleccionar *Celdas en Blanco* y aceptar
+		3.4 Se seleccioanra la celda y se remcarcara un celda con borde como doble linea
+		3.5 sin hacer clicl en ningun lado Escribimos ** \N ** y Control+Enter para insertar en toda la selccion de celdas vacias
+		3.6 Los datos ya estan preparados ser exportados para mysql en php myadmin
+		
+		4 EXPORTAR DATOS O GUARDAR COMO EN EXCEL
+		4.1 Guardar como en excel- Tipo-> CSV (delimitado por comas)(*.csv)
+		4.2 Listo para datos sin Ñ O TILEDE O CARACTERES Especial*-
+		
+		5 Convertir datos a formato adminito por MYSQL O TABLE DESTINO en este caso UTF-8
+		5.1 Con la herramienta NOTEPAD++ camairemos la codificacion
+		5.2 Localizamos el Archivo CSV y abricmos con Notepad ++
+		5.3 Codificacion->Convertir a UTF-8
+		5.4 Verificar y debe estar marcado Codificar en UTF-8
+		
+		
+		6 Importar en php my Admin
+		6.1 Pestaña Importar
+		6.2 Seleccionamos el csv a importar y codficiacion UTF-8
+		6.3 En Formato-> CSV using LOAD DATA
+		6.4 Opciones especificas al formato verificamos que las columnas separadas por: coma o ´punto y como depende como lo exporto excel
+		por defecto es punto y coma pero si es otro ya sea coma reemplazarlo por el simbolo
+		
+		7 Esperar a que cargue y Listo, la data del excel se ha cargadoc orrectamente
+		
+		
